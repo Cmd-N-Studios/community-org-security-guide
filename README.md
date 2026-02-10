@@ -1,5 +1,7 @@
 # A Guide to Privacy Best Practice in Community Organizations
-This guide is written for non-technical folks who organize community volunteers. It’s focus is not to maximize all possible security, but to balance security with usability.
+This guide is written for non-technical folks who organize community volunteers. It's focus is not to maximize all possible security, but to balance security with usability.
+
+> For more detailed and comprehensive security guidance, the [EFF's Surveillance Self-Defense](https://ssd.eff.org/) guide is an excellent resource. It covers threat modeling, tool tutorials, and security scenarios for activists, journalists, and community organizers. We also recommend their article on [Building a Community Privacy Plan](https://www.eff.org/deeplinks/2025/02/building-community-privacy-plan).
 
 ## What are we trying to avoid
 For this document, we are trying most to protect against the **exposure of personal information to outsiders.**
@@ -13,7 +15,7 @@ Statistically, here are the most likely scenarios where this exposure happens an
 - Someone takes your phone and quickly shows your face to it to unlock it - now has access to all of your Signal chats.
 
 #### Best Mitigation:
-- [ ] **Disable FaceID / TouchID and use a passcode instead.** It is difficult and illegal to compel you to give a passcode from memory, vs. forcing your finger/face to the sensor.
+- [ ] **Disable FaceID / TouchID and use a passcode instead.** It is difficult and illegal to compel you to give a passcode from memory, vs. forcing your finger/face to the sensor. (See the EFF's guide on [iPhone](https://ssd.eff.org/module/how-to-get-to-know-iphone-privacy-and-security-settings) and [Android](https://ssd.eff.org/module/how-to-get-to-know-android-privacy-and-security-settings) privacy settings.)
 - [ ] **Set a lock password** on your computer:
   - macOS: 
     - System Settings > Lock Screen - Turn display off on battery when inactive for 1 minute
@@ -35,8 +37,8 @@ Statistically, here are the most likely scenarios where this exposure happens an
 #### Mitigations
 - [ ] **Do not use shared docs for sensitive info**. Human error over-sharing on Google Docs and other collaborative apps is rampant. **Prefer to send files via [Signal Desktop](https://signal.org/download/).**
   - Even if you use encrypted Proton Docs, it doesn’t prevent you from accidentally sharing it with the wrong person. 
-- [ ] **Do not use email** for sensitive communications - Use **Signal**.
-- [ ] **Verify via a codeword** when user who should already have access to something sensitive is asking again. Your whole team can share a codeword, and you can change it when a team member leaves. Prefer verbal confirmation to text. 
+- [ ] **Do not use email** for sensitive communications - Use **Signal**. (See the EFF's guide on [how to use Signal](https://ssd.eff.org/module/how-to-use-signal).)
+- [ ] **Verify via a codeword** when user who should already have access to something sensitive is asking again. Your whole team can share a codeword, and you can change it when a team member leaves. Prefer verbal confirmation to text. (See the EFF's guide on [avoiding phishing attacks](https://ssd.eff.org/module/how-avoid-phishing-attacks).)
 
 ### Service / Company leaks data
 #### Examples:
@@ -67,7 +69,10 @@ Statistically, here are the most likely scenarios where this exposure happens an
    1. Tip, if most of your collaboration is your team adding data, then it is preferred for them to just submit things to a secure form (E.g. [Jotform](https://www.jotform.com/encrypted-forms/))
 9. **I need to save contact information on my phone**: With ADP enabled, Apple Contacts on iCloud are secure. Make sure contacts are not merged ones from Google. 
 10. **I need to organize a team securely:** [Proton](https://proton.me) (mail, meetings, calendars, docs). 
-11. **I need to work at a cafe**: Using public wifi is safe for data if you follow the steps above. If someone is trying to actively track you, then public wifi risks you revealing your location via activity. In that case you can use a VPN ([NordVPN](https://nordvpn.com)/[Proton VPN](https://protonvpn.com)), or you can hotspot to your phone. 
+11. **I need to work at a cafe**: Using public wifi is safe for data if you follow the steps above. If someone is trying to actively track you, then public wifi risks you revealing your location via activity. In that case you can use a VPN ([NordVPN](https://nordvpn.com)/[Proton VPN](https://protonvpn.com)), or you can hotspot to your phone.
 
-
+## Further Reading
+- [EFF Surveillance Self-Defense](https://ssd.eff.org/) - Comprehensive guides on privacy and security tools, threat modeling, and security planning.
+- [EFF SSD Tool Guides](https://ssd.eff.org/module-categories/tool-guides) - Step-by-step tutorials for installing and using privacy tools (Signal, Tor, device encryption, 2FA, and more).
+- [Building a Community Privacy Plan (EFF)](https://www.eff.org/deeplinks/2025/02/building-community-privacy-plan) - How to develop a collective security strategy for your community or organization.
 
